@@ -68,7 +68,7 @@ Estimates are used exactly as published. No confidence or uncertainty intervals 
 
 [GBD_Analysis_Summary.pdf](GBD_Analysis_Summary.pdf)
 
-Full annotated analysis:
+Full annotated analysis: https://teteyvon.github.io/Cameroon-gbd-analysis/
 
 ## Notes and limitations
 
