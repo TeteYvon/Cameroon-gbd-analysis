@@ -66,6 +66,8 @@ Estimates are used exactly as published. No confidence or uncertainty intervals 
 
 [Age-standardized DALY rate](fig_asr_dalys.png)
 
+[GBD_Analysis_Summary.pdf](GBD_Analysis_Summary.pdf)
+
 ## Notes and limitations
 
 - Age-standardized rates remove the effect of population size and age structure, which is why they differ from the absolute counts.
